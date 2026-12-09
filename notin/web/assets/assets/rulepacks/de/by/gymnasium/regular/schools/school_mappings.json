@@ -1,0 +1,14 @@
+[
+  {
+    "id": "de-by-example-school-a",
+    "baseProfileId": "de-by-gymnasium-regular-default-draft",
+    "appliedRuleSetIds": ["de-by-gymnasium-shared-example-v1"],
+    "schoolOverrideId": "de-by-example-school-override-v1"
+  },
+  {
+    "id": "de-by-example-school-b",
+    "baseProfileId": "de-by-gymnasium-regular-default-draft",
+    "appliedRuleSetIds": ["de-by-gymnasium-shared-example-v1"],
+    "schoolOverrideId": null
+  }
+]

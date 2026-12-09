@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-09-19",
+  "appId": "com.tschmied.notin",
+  "scope": "Transparent coverage registry for automated school-law calculations",
+  "disclaimer": "A source reference is not equivalent to a legally verified executable rule pack. Only rule areas explicitly marked automated are evaluated by the app.",
+  "countries": [
+    {
+      "code": "DE",
+      "name": "Deutschland",
+      "status": "partially_implemented",
+      "federalStates": [
+        {
+          "code": "BW",
+          "name": "Baden-Württemberg",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "BY",
+          "name": "Bayern",
+          "regularRules": "draft_generic_gymnasium",
+          "abiturRules": "reviewed_core_incomplete",
+          "rulePackId": "de-by-gymnasium-abitur-g9-reviewed-core",
+          "automatedAreas": [
+            "40 Einbringungen und Fachhöchstgrenzen",
+            "Prüfungsanzahl 3 schriftlich plus 2 mündlich",
+            "Block-I- und Block-II-Mindestpunktprüfungen",
+            "0-Punkte-, 5-Punkte- und Prüfungs-Schwellen",
+            "Aufgabenfeldabdeckung im implementierten Kern",
+            "amtliche 300- bis 900-Punkte-Umrechnungstabelle und getrennte nichtamtliche Hochrechnung",
+            "Pflichteinbringungen des modellierten Anlage-10-Kerns einschließlich W-Seminar",
+            "Seminararbeit als eigene zweifach gewertete Leistung nach § 29 Abs. 6",
+            "Prüfungsformeln für Zusatzprüfung sowie besondere Fachprüfung Musik und Sport",
+            "bedingtes Sport-Maximum abhängig vom Status als Abiturprüfungsfach",
+            "deterministische Auswahloptimierung für modellierte Mindest- und Höchstregeln"
+          ],
+          "unsupportedAreas": [
+            "Wochenstunden- und Belegungsverläufe",
+            "Nachweis zweite Fremdsprache",
+            "sämtliche Substitutionskombinationen",
+            "sämtliche Kernfach-Prüfungskombinationen",
+            "schulische Ermessensentscheidungen und Einzelfallausnahmen"
+          ],
+          "officialSources": [
+            "https://www.gesetze-bayern.de/Content/Document/BayGSO-44",
+            "https://www.gesetze-bayern.de/Content/Document/BayGSO-52",
+            "https://www.gesetze-bayern.de/Content/Document/BayGSO-53",
+            "https://www.gesetze-bayern.de/Content/Document/BayGSO-54",
+            "https://www.gesetze-bayern.de/Content/Document/BayGSO-ANL_17",
+            "https://www.gesetze-bayern.de/Content/Document/BayGSO-ANL_21",
+            "https://www.gesetze-bayern.de/Content/Document/BayGSO-ANL_23"
+          ]
+        },
+        {
+          "code": "BE",
+          "name": "Berlin",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "BB",
+          "name": "Brandenburg",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "HB",
+          "name": "Bremen",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "HH",
+          "name": "Hamburg",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "HE",
+          "name": "Hessen",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "MV",
+          "name": "Mecklenburg-Vorpommern",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "NI",
+          "name": "Niedersachsen",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "NW",
+          "name": "Nordrhein-Westfalen",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "RP",
+          "name": "Rheinland-Pfalz",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "SL",
+          "name": "Saarland",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "SN",
+          "name": "Sachsen",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "ST",
+          "name": "Sachsen-Anhalt",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "SH",
+          "name": "Schleswig-Holstein",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        },
+        {
+          "code": "TH",
+          "name": "Thüringen",
+          "regularRules": "not_implemented",
+          "abiturRules": "not_implemented"
+        }
+      ]
+    }
+  ]
+}

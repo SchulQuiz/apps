@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "datasets": [
+    {
+      "id": "jedeschule-de-schools",
+      "name": "JedeSchule.de Schuldatenbank",
+      "snapshotDate": "2026-07-11",
+      "recordCount": 34056,
+      "license": "ODbL-1.0",
+      "attribution": "Schuldaten: JedeSchule.de, bereitgestellt unter der Open Database License (ODbL) 1.0.",
+      "source": "https://jedeschule.de"
+    }
+  ]
+}

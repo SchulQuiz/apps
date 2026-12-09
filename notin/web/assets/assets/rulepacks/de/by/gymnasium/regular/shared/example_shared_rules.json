@@ -1,0 +1,12 @@
+{
+  "id": "de-by-gymnasium-shared-example-v1",
+  "version": "1.0.0-draft.1",
+  "verificationStatus": "draft",
+  "priority": 40,
+  "values": {
+    "calculation.explanationTag": "example-shared-rule"
+  },
+  "sourceReferences": [
+    "Technisches Beispiel für gemeinsam referenzierbare Schulregeln."
+  ]
+}

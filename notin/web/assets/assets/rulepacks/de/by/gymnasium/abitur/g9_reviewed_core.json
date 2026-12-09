@@ -1,0 +1,422 @@
+{
+  "id": "de-by-gymnasium-abitur-g9-reviewed-core",
+  "version": "2026.09-reviewed-core.4",
+  "validFrom": "2026-08-01",
+  "validUntil": null,
+  "graduationYears": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+  ],
+  "verificationStatus": "reviewed",
+  "sourceReferences": [
+    "Bayern.Recht · GSO §§ 21–23 Leistungsnachweise · Text gilt ab 01.08.2026 · https://www.gesetze-bayern.de/Content/Document/BayGSO-G4_1",
+    "Bayern.Recht · GSO § 29 Halbjahresleistungen · Text gilt ab 01.08.2026 · https://www.gesetze-bayern.de/Content/Document/BayGSO-29",
+    "Bayern.Recht · Leistungsfach Kunst G9 · https://www.gesetze-bayern.de/Content/Document/BayVV_2235_1_1_5_K_13894/true",
+    "Bayern.Recht · Sportunterricht Jahrgangsstufen 12 und 13 G9 · https://www.gesetze-bayern.de/Content/Document/BayVV_2235_1_1_5_K_13224/true",
+    "Bayern.Recht · GSO § 44 Zulassung · Text gilt ab 01.08.2026 · https://www.gesetze-bayern.de/Content/Document/BayGSO-44",
+    "Bayern.Recht · GSO § 52 Festsetzung des Prüfungsergebnisses · Text gilt ab 01.08.2026 · https://www.gesetze-bayern.de/Content/Document/BayGSO-52",
+    "Bayern.Recht · GSO § 53 Festsetzung der Gesamtqualifikation · Text gilt ab 01.08.2026 · https://www.gesetze-bayern.de/Content/Document/BayGSO-53",
+    "Bayern.Recht · GSO § 54 Zuerkennung der allgemeinen Hochschulreife · Text gilt ab 01.08.2026 · https://www.gesetze-bayern.de/Content/Document/BayGSO-54",
+    "Bayern.Recht · GSO Anlage 10 verpflichtende Einbringung · Text gilt ab 01.08.2026 · https://www.gesetze-bayern.de/Content/Document/BayGSO-ANL_17",
+    "Bayern.Recht · GSO Anlage 12 Zusatzprüfungsformel · Text gilt ab 01.08.2026 · https://www.gesetze-bayern.de/Content/Document/BayGSO-ANL_21",
+    "Bayern.Recht · GSO Anlage 13 Umrechnungstabelle · Text gilt ab 01.08.2026 · https://www.gesetze-bayern.de/Content/Document/BayGSO-ANL_23",
+    "Bayerisches Staatsministerium für Unterricht und Kultus · Abiturprüfung 2026 · https://www.km.bayern.de/lernen/schularten/gymnasium/aktuelles-abiturpruefung-2026"
+  ],
+  "parentProfileId": null,
+  "displayName": "Bayern · Gymnasium · G9 – geprüfter Kern (unvollständig)",
+  "assessmentScale": {
+    "id": "de-upper-secondary-0-15",
+    "minimumValue": 0,
+    "maximumValue": 15,
+    "allowedValues": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "higherValueIsBetter": true,
+    "displayPrecision": 1,
+    "colors": {
+      "0": {
+        "darkText": "#FF6B78",
+        "lightText": "#B00020",
+        "darkFill": "#AF2635",
+        "lightFill": "#B00020",
+        "darkBorder": "#F15161",
+        "lightBorder": "#B00020",
+        "onFill": "#FFFFFF"
+      },
+      "1": {
+        "darkText": "#FF756F",
+        "lightText": "#B51F12",
+        "darkFill": "#AD312C",
+        "lightFill": "#B51F12",
+        "darkBorder": "#F15E54",
+        "lightBorder": "#B51F12",
+        "onFill": "#FFFFFF"
+      },
+      "2": {
+        "darkText": "#FF8269",
+        "lightText": "#B82A0E",
+        "darkFill": "#B23B27",
+        "lightFill": "#B82A0E",
+        "darkBorder": "#F16C4F",
+        "lightBorder": "#B82A0E",
+        "onFill": "#FFFFFF"
+      },
+      "3": {
+        "darkText": "#FF9161",
+        "lightText": "#B63A00",
+        "darkFill": "#B54A1C",
+        "lightFill": "#B63A00",
+        "darkBorder": "#F17C45",
+        "lightBorder": "#B63A00",
+        "onFill": "#FFFFFF"
+      },
+      "4": {
+        "darkText": "#FFA25C",
+        "lightText": "#AE4A00",
+        "darkFill": "#B45A11",
+        "lightFill": "#AE4A00",
+        "darkBorder": "#F28E43",
+        "lightBorder": "#AE4A00",
+        "onFill": "#FFFFFF"
+      },
+      "5": {
+        "darkText": "#FFB45B",
+        "lightText": "#A45B00",
+        "darkFill": "#AD6A10",
+        "lightFill": "#A45B00",
+        "darkBorder": "#F2A047",
+        "lightBorder": "#A45B00",
+        "onFill": "#FFFFFF"
+      },
+      "6": {
+        "darkText": "#F7C15E",
+        "lightText": "#966800",
+        "darkFill": "#A17812",
+        "lightFill": "#966800",
+        "darkBorder": "#EAB253",
+        "lightBorder": "#966800",
+        "onFill": "#FFFFFF"
+      },
+      "7": {
+        "darkText": "#EBCB62",
+        "lightText": "#817000",
+        "darkFill": "#917F16",
+        "lightFill": "#817000",
+        "darkBorder": "#DCC05A",
+        "lightBorder": "#817000",
+        "onFill": "#FFFFFF"
+      },
+      "8": {
+        "darkText": "#DAD568",
+        "lightText": "#6D7700",
+        "darkFill": "#7D881C",
+        "lightFill": "#6D7700",
+        "darkBorder": "#CAD05F",
+        "lightBorder": "#6D7700",
+        "onFill": "#FFFFFF"
+      },
+      "9": {
+        "darkText": "#C8DD6D",
+        "lightText": "#587D00",
+        "darkFill": "#6A9022",
+        "lightFill": "#587D00",
+        "darkBorder": "#B7D564",
+        "lightBorder": "#587D00",
+        "onFill": "#FFFFFF"
+      },
+      "10": {
+        "darkText": "#B5E274",
+        "lightText": "#438100",
+        "darkFill": "#57962A",
+        "lightFill": "#438100",
+        "darkBorder": "#A4DB69",
+        "lightBorder": "#438100",
+        "onFill": "#FFFFFF"
+      },
+      "11": {
+        "darkText": "#A1E57D",
+        "lightText": "#2C830D",
+        "darkFill": "#459A34",
+        "lightFill": "#2C830D",
+        "darkBorder": "#90DE71",
+        "lightBorder": "#2C830D",
+        "onFill": "#FFFFFF"
+      },
+      "12": {
+        "darkText": "#8BE58A",
+        "lightText": "#16813A",
+        "darkFill": "#349848",
+        "lightFill": "#16813A",
+        "darkBorder": "#78DD7B",
+        "lightBorder": "#16813A",
+        "onFill": "#FFFFFF"
+      },
+      "13": {
+        "darkText": "#77E39A",
+        "lightText": "#087D48",
+        "darkFill": "#24935A",
+        "lightFill": "#087D48",
+        "darkBorder": "#64DA8A",
+        "lightBorder": "#087D48",
+        "onFill": "#FFFFFF"
+      },
+      "14": {
+        "darkText": "#67E0A5",
+        "lightText": "#00794F",
+        "darkFill": "#168C65",
+        "lightFill": "#00794F",
+        "darkBorder": "#54D795",
+        "lightBorder": "#00794F",
+        "onFill": "#FFFFFF"
+      },
+      "15": {
+        "darkText": "#5ADCAD",
+        "lightText": "#007354",
+        "darkFill": "#0B856B",
+        "lightFill": "#007354",
+        "darkBorder": "#48D29D",
+        "lightBorder": "#007354",
+        "onFill": "#FFFFFF"
+      }
+    }
+  },
+  "periods": [
+    "term12_1",
+    "term12_2",
+    "term13_1",
+    "term13_2"
+  ],
+  "examWeight": 4,
+  "totalProjectionPoints": 900,
+  "targetInclusions": 40,
+  "minimumWrittenExams": 3,
+  "minimumOralExams": 2,
+  "maximumInclusionsPerSubject": 4,
+  "minimumByRuleTag": {
+    "required_all": 4,
+    "religion_three_of_four": 3,
+    "history_three_of_four": 3,
+    "arts_three_of_four": 3,
+    "w_seminar": 2
+  },
+  "pointToGradeBands": [
+    {
+      "minimum": 823,
+      "maximum": 900,
+      "grade": 1.0
+    },
+    {
+      "minimum": 805,
+      "maximum": 822,
+      "grade": 1.1
+    },
+    {
+      "minimum": 787,
+      "maximum": 804,
+      "grade": 1.2
+    },
+    {
+      "minimum": 769,
+      "maximum": 786,
+      "grade": 1.3
+    },
+    {
+      "minimum": 751,
+      "maximum": 768,
+      "grade": 1.4
+    },
+    {
+      "minimum": 733,
+      "maximum": 750,
+      "grade": 1.5
+    },
+    {
+      "minimum": 715,
+      "maximum": 732,
+      "grade": 1.6
+    },
+    {
+      "minimum": 697,
+      "maximum": 714,
+      "grade": 1.7
+    },
+    {
+      "minimum": 679,
+      "maximum": 696,
+      "grade": 1.8
+    },
+    {
+      "minimum": 661,
+      "maximum": 678,
+      "grade": 1.9
+    },
+    {
+      "minimum": 643,
+      "maximum": 660,
+      "grade": 2.0
+    },
+    {
+      "minimum": 625,
+      "maximum": 642,
+      "grade": 2.1
+    },
+    {
+      "minimum": 607,
+      "maximum": 624,
+      "grade": 2.2
+    },
+    {
+      "minimum": 589,
+      "maximum": 606,
+      "grade": 2.3
+    },
+    {
+      "minimum": 571,
+      "maximum": 588,
+      "grade": 2.4
+    },
+    {
+      "minimum": 553,
+      "maximum": 570,
+      "grade": 2.5
+    },
+    {
+      "minimum": 535,
+      "maximum": 552,
+      "grade": 2.6
+    },
+    {
+      "minimum": 517,
+      "maximum": 534,
+      "grade": 2.7
+    },
+    {
+      "minimum": 499,
+      "maximum": 516,
+      "grade": 2.8
+    },
+    {
+      "minimum": 481,
+      "maximum": 498,
+      "grade": 2.9
+    },
+    {
+      "minimum": 463,
+      "maximum": 480,
+      "grade": 3.0
+    },
+    {
+      "minimum": 445,
+      "maximum": 462,
+      "grade": 3.1
+    },
+    {
+      "minimum": 427,
+      "maximum": 444,
+      "grade": 3.2
+    },
+    {
+      "minimum": 409,
+      "maximum": 426,
+      "grade": 3.3
+    },
+    {
+      "minimum": 391,
+      "maximum": 408,
+      "grade": 3.4
+    },
+    {
+      "minimum": 373,
+      "maximum": 390,
+      "grade": 3.5
+    },
+    {
+      "minimum": 355,
+      "maximum": 372,
+      "grade": 3.6
+    },
+    {
+      "minimum": 337,
+      "maximum": 354,
+      "grade": 3.7
+    },
+    {
+      "minimum": 319,
+      "maximum": 336,
+      "grade": 3.8
+    },
+    {
+      "minimum": 301,
+      "maximum": 318,
+      "grade": 3.9
+    },
+    {
+      "minimum": 300,
+      "maximum": 300,
+      "grade": 4.0
+    }
+  ],
+  "metadata": {
+    "schemaVersion": 2,
+    "supportsFinalCalculation": false,
+    "supportsBavarianTermCalculation": true,
+    "optimizerEntitlement": "autoInclusionOptimization",
+    "unsupportedRuleAreas": [
+      "course_hours",
+      "second_foreign_language_proof",
+      "all_substitution_combinations",
+      "core_exam_substitution_combinations",
+      "school_decisions_and_individual_exceptions"
+    ]
+  },
+  "admissionRules": {
+    "minimumBlockOnePoints": 200,
+    "minimumPassingInclusions": 32,
+    "passingThresholdPoints": 5,
+    "minimumPointsPerIncludedResult": 1,
+    "minimumCoreSubjectTermPoints": 48,
+    "minimumExamSubjectTermPoints": 100,
+    "minimumScienceInclusions": 4,
+    "minimumForeignLanguageInclusions": 4,
+    "maximumSportInclusions": 3,
+    "maximumBlockOnePoints": 600,
+    "maximumBlockTwoPoints": 300,
+    "requiredTaskFields": [
+      "languagesArts",
+      "socialSciences",
+      "mathScience"
+    ],
+    "requiresAdvancedSubject": true,
+    "supportsCourseHourValidation": false,
+    "supportsSeminarValidation": true,
+    "supportsSecondForeignLanguageValidation": false,
+    "supportsAllSubstitutionCases": false,
+    "minimumExamBlockPoints": 100,
+    "minimumExamResultWeightedPoints": 4,
+    "minimumStrongExamResults": 3,
+    "minimumStrongExamWeightedPoints": 20,
+    "minimumTotalQualificationPoints": 300,
+    "maximumWeakExamResultsPerTaskField": 1,
+    "weakExamThresholdWeightedPoints": 16,
+    "supportsCoreExamCombinationValidation": false,
+    "supportsSpecialExamFormulas": true
+  }
+}

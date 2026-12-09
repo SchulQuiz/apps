@@ -1,0 +1,55 @@
+{
+  "id": "de-by-gymnasium-regular-default-draft",
+  "version": "1.2.0-draft.3",
+  "validFrom": "2026-08-01",
+  "validUntil": null,
+  "graduationYears": [],
+  "verificationStatus": "draft",
+  "sourceReferences": [
+    "Bayern.Recht · GSO § 16 Kernfächer · https://www.gesetze-bayern.de/Content/Document/BayGSO-16",
+    "Bayern.Recht · GSO § 21 Leistungsnachweise · https://www.gesetze-bayern.de/Content/Document/BayGSO-21",
+    "Bayern.Recht · GSO § 22 Große Leistungsnachweise · https://www.gesetze-bayern.de/Content/Document/BayGSO-22",
+    "Bayern.Recht · GSO § 23 Kleine Leistungsnachweise · https://www.gesetze-bayern.de/Content/Document/BayGSO-23",
+    "Bayern.Recht · GSO § 28 Bildung der Jahresfortgangsnote · https://www.gesetze-bayern.de/Content/Document/BayGSO-28"
+  ],
+  "parentProfileId": null,
+  "displayName": "Bayern · Gymnasium · Standard",
+  "countryId": "de",
+  "administrativeAreaIds": ["de-by"],
+  "schoolTypeId": "gymnasium",
+  "assessmentScale": {
+    "id": "de-grades-1-6",
+    "minimumValue": 1,
+    "maximumValue": 6,
+    "allowedValues": [1, 2, 3, 4, 5, 6],
+    "higherValueIsBetter": false,
+    "displayPrecision": 1,
+    "colors": {
+      "1": {"darkText":"#77E6A7","lightText":"#087A3F","darkFill":"#17854A","lightFill":"#087A3F","darkBorder":"#5FD893","lightBorder":"#087A3F","onFill":"#FFFFFF"},
+      "2": {"darkText":"#B8E36B","lightText":"#5E7C00","darkFill":"#698E21","lightFill":"#5E7C00","darkBorder":"#A7D85C","lightBorder":"#5E7C00","onFill":"#FFFFFF"},
+      "3": {"darkText":"#F5D968","lightText":"#8A6500","darkFill":"#9B7613","lightFill":"#8A6500","darkBorder":"#E9CC4E","lightBorder":"#8A6500","onFill":"#FFFFFF"},
+      "4": {"darkText":"#FFB65E","lightText":"#A94F00","darkFill":"#B15B0C","lightFill":"#A94F00","darkBorder":"#F4A54C","lightBorder":"#A94F00","onFill":"#FFFFFF"},
+      "5": {"darkText":"#FF8A67","lightText":"#B72E13","darkFill":"#B83D25","lightFill":"#B72E13","darkBorder":"#F17452","lightBorder":"#B72E13","onFill":"#FFFFFF"},
+      "6": {"darkText":"#FF6B78","lightText":"#B00020","darkFill":"#AF2635","lightFill":"#B00020","darkBorder":"#F15161","lightBorder":"#B00020","onFill":"#FFFFFF"}
+    }
+  },
+  "calculationGroups": [
+    {"id":"large","weight":2.0,"displayName":"Große Leistungsnachweise"},
+    {"id":"small","weight":1.0,"displayName":"Kleine Leistungsnachweise"}
+  ],
+  "defaultCategories": [
+    {"templateId":"written_exam","name":"Schulaufgabe","weight":1.0,"displayStyle":"filled","calculationGroupId":"large","sortOrder":0,"iconValue":"written_exam"},
+    {"templateId":"short_test","name":"Kurzarbeit","weight":2.0,"displayStyle":"outlined","calculationGroupId":"small","sortOrder":1,"iconValue":"short_test"},
+    {"templateId":"quiz","name":"Stegreifaufgabe","weight":1.0,"displayStyle":"plain","calculationGroupId":"small","sortOrder":2,"iconValue":"quiz"},
+    {"templateId":"small_assessment","name":"Kleiner Leistungsnachweis","weight":1.0,"displayStyle":"plain","calculationGroupId":"small","sortOrder":3,"iconValue":"small_assessment"},
+    {"templateId":"oral","name":"Mündliche Note","weight":1.0,"displayStyle":"plain","calculationGroupId":"small","sortOrder":4,"iconValue":"oral"},
+    {"templateId":"presentation","name":"Präsentation","weight":1.0,"displayStyle":"plain","calculationGroupId":"small","sortOrder":5,"iconValue":"presentation"},
+    {"templateId":"project","name":"Projekt","weight":1.0,"displayStyle":"plain","calculationGroupId":"small","sortOrder":6,"iconValue":"project"},
+    {"templateId":"other","name":"Sonstiger Leistungsnachweis","weight":1.0,"displayStyle":"plain","calculationGroupId":"small","sortOrder":7,"iconValue":"other"}
+  ],
+  "metadata": {
+    "schemaVersion": 1,
+    "legalModel": "bavarian_large_small_individual_grades",
+    "weightingRule": "one_to_one_for_two_school_exams_two_to_one_for_more"
+  }
+}

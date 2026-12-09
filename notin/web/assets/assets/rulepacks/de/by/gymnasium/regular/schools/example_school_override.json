@@ -1,0 +1,12 @@
+{
+  "id": "de-by-example-school-override-v1",
+  "version": "1.0.0-draft.1",
+  "verificationStatus": "draft",
+  "priority": 50,
+  "values": {
+    "calculation.schoolOverrideTag": "example-school-override"
+  },
+  "sourceReferences": [
+    "Technisches Beispiel; keine schulrechtlich verifizierte Sonderregel."
+  ]
+}

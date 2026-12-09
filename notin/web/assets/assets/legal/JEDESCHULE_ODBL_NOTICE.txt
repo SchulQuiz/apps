@@ -1,0 +1,12 @@
+Schuldaten-Attribution
+
+Die eingebettete deutsche Schulliste basiert auf einem Datenbank-Snapshot von
+JedeSchule.de vom 11.07.2026 und wird unter der Open Database License (ODbL)
+1.0 verwendet.
+
+Attribution: Schuldaten: JedeSchule.de.
+
+Die ODbL verlangt insbesondere Attribution und bei öffentlich genutzten
+abgeleiteten Datenbanken die Einhaltung der Share-Alike-Bedingungen. Vor einer
+Veröffentlichung der App sind die konkrete Distribution und etwaige
+Datenbankänderungen nochmals lizenzrechtlich zu prüfen.
