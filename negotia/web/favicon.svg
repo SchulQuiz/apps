@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>Negotia — Signature Final</title>
+  <rect width="1000" height="1000" rx="225" fill="#E3EDAF"/>
+  <g transform="translate(1 13) scale(0.95)" fill="#203F32">
+    <path d="M255 210 H716.029437 A12 12 0 0 1 724.514719 230.485281 L628.514719 326.485281 A12 12 0 0 1 620.029437 330 H255 A60 60 0 0 1 255 210 Z"/>
+    <path d="M255 390 H536.029437 A12 12 0 0 1 544.514719 410.485281 L448.514719 506.485281 A12 12 0 0 1 440.029437 510 H255 A60 60 0 0 1 255 390 Z"/>
+    <path d="M345 653 L455 763 L808 410" fill="none" stroke="#203F32" stroke-width="175" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
